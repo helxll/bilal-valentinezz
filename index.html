@@ -1,0 +1,262 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;title&gt;Bilal Valentine&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: black;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #ff8ad6;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-family: "Courier New", monospace;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>overflow: hidden;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hidden { display: none; }</p>
+<p class="p2"><br></p>
+<p class="p1">#loading {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: black;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 22px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.pixel-box {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 3px solid #ff4fc3;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 20px auto;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 85%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>transition: box-shadow 0.3s ease;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #ff4fc3;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 12px 25px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.heart {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: pink;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>animation: floatUp 6s linear infinite;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes floatUp {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>from { transform: translateY(100vh); opacity:1; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>to { transform: translateY(-10vh); opacity:0; }</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.pet {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 55px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>transition: transform 0.2s ease;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.pet-name {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: -5px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">#hugButton {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #ff4fc3;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>user-select: none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hugGlow {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-shadow: 0 0 30px #ff4fc3;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.screenHug {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>animation: hugWrap 1s ease forwards;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes hugWrap {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>0% { background: black; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>50% { background: #2b001f; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>100% { background: black; }</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.wag {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>animation: wag 0.4s infinite alternate;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes wag {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>from { transform: rotate(-10deg); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>to { transform: rotate(10deg); }</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.purr {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>animation: purr 0.5s infinite alternate;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes purr {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>from { transform: scale(1); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>to { transform: scale(1.1); }</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="loading"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Loading Puppy Eyes for Bilal...&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div id="game" class="hidden"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;BILAL: LONG DISTANCE MODE&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="pixel-box" id="content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="nextStage()"&gt;Start&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pet" id="lucy"&gt;🐱&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pet-name"&gt;Lucy&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pet" id="cloo"&gt;🐶&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pet-name"&gt;Cloo&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;audio autoplay loop&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_3d8d7b1e45.mp3?filename=romantic-ambient-11009.mp3" type="audio/mp3"&gt;</p>
+<p class="p1">&lt;/audio&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">window.addEventListener("load", function(){</p>
+<p class="p2"><br></p>
+<p class="p1">let stage = 0;</p>
+<p class="p1">let lucyClicks = 0;</p>
+<p class="p1">let hugTimer;</p>
+<p class="p2"><br></p>
+<p class="p1">setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("loading").classList.add("hidden");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("game").classList.remove("hidden");</p>
+<p class="p1">}, 2000);</p>
+<p class="p2"><br></p>
+<p class="p1">setInterval(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const heart = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>heart.className = "heart";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>heart.style.left = Math.random() * 100 + "vw";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>heart.innerHTML = "💖";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.appendChild(heart);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>setTimeout(() =&gt; heart.remove(), 6000);</p>
+<p class="p1">}, 900);</p>
+<p class="p2"><br></p>
+<p class="p1">window.nextStage = function() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>stage++;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const content = document.getElementById("content");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if(stage === 1){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;you’re so far but always on my mind&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="nextStage()"&gt;Next&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>else if(stage === 2){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;congrats you’re the dumbest but I love you the mostest&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="nextStage()"&gt;Next&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>else if(stage === 3){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;oop, where’s your waist????&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="nextStage()"&gt;Next&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>else if(stage === 4){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>content.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;Happy Valentine’s habibi&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="hugButton"&gt;Press &amp; Hold for Hug&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const hugButton = document.getElementById("hugButton");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>hugButton.addEventListener("mousedown", startHug);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>hugButton.addEventListener("touchstart", startHug);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>hugButton.addEventListener("mouseup", endHug);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>hugButton.addEventListener("mouseleave", endHug);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>hugButton.addEventListener("touchend", endHug);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function startHug(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("content").classList.add("hugGlow");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.classList.add("screenHug");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("cloo").classList.add("wag");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (navigator.vibrate) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>navigator.vibrate([200,100,200]);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>hugTimer = setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("content").innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;💖💖💖&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;you’re so far but always on my mind&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}, 1500);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function endHug(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>clearTimeout(hugTimer);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("content").classList.remove("hugGlow");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.classList.remove("screenHug");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("cloo").classList.remove("wag");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("lucy").addEventListener("click", function(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>lucyClicks++;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("lucy").classList.add("purr");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>setTimeout(()=&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("lucy").classList.remove("purr");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},500);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if(lucyClicks &gt;= 5){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("content").innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;congrats you’re the dumbest but I love you the mostest&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">});</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
